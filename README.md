@@ -1,3 +1,4 @@
+![Preview](./preview.png)
 # 辙隙启动器 · Between Discs (Tauri)
 
 这是基于 Tauri 2 + Rust 的 Windows 桌面启动器。主界面不是社区网站，也不通过 iframe 加载远程 UI；Vite 生成的本地界面资源由 Tauri 嵌入 EXE，并通过 Tauri 本地应用协议加载。需要说明：Tauri 在 Windows 上仍使用系统 WebView2 渲染前端，这是 Tauri 的底层机制；窗口生命周期、登录、网络请求、实例管理和游戏进程均由 Tauri/Rust 管理。
